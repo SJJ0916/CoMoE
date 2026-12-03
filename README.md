@@ -49,7 +49,7 @@ Organize them in `your dataset root dir` folder as follows:
 
 ## Guidance of experiments
 
-Please download the checkpoints files from [here](https://pan.baidu.com/s/18FNB_82-trYowkqsafKH4g?pwd=qwer) and then release them into ./logs, as follows. 
+Please download the checkpoints files from [here](https://pan.baidu.com/s/16an5DQ-MDSZt9JQjMZL7IQ?pwd=t877) or [here](https://pan.baidu.com/s/1mZ2gLRZewdaxQz-d11rIlA?pwd=qwer) and then release them into ./logs, as follows. 
 ```
 |-- logs/
 |   |-- <CUHK-PEDES>/
